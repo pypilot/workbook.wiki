@@ -26,11 +26,11 @@ Second thing to mention is the **gains** of the steering mechanism. They determi
 So to use compass mode, you need to make sure your compass has been calibrated, and your gains are set properly. More about both of them later.
 
 ## GPS Mode
-Another autopilot mode is the GPS mode. In fact, this is a bad name. It should have been called Track mode. Because that is what it does. In this mode, pypilot follows a track.
+Another autopilot mode is the GPS mode. In this mode, the course is based on true north rather than magetic north.
 
-A track is defined by a _bearing_ (intended heading) and _cross track error_. If pypilot is set in Track mode, it will steer the bearing, but correct the bearing based on the cross track error. For instance, if the bearing is due north, but you are 50 meters left of track, pypilot would steer 010 to get back to track.
+If APB messages from a plotter are regularly sent, pypilot follows a track as the heading to hold is continuously updated from the plotter.
 
-Plotter software like opencpn will send out track information for subsequent segments of a route. If you create a route in opencpn and activate the route, pypilot will pick it up and enable the Track mode, so you can select it. There is some debate about whether pypilot should be forced to follow a track when activated, or allow you to choose compass mode nevertheless. Also, when you pass a waypoint, pypilot will flick to the new bearing without warning. So some care must be taken using the Track mode.
+Plotter software like opencpn will send out track information for subsequent segments of a route. If you create a route in opencpn and activate the route, pypilot will pick it up and enable the Track mode, so you can select it. pypilot will normally be forced to follow a track when activated, to allow you to choose compass mode with an active route, you should set the "talker id" to 'GP' for the opencpn connection rather than the default.  Also, when you pass a waypoint, pypilot will flick to the new bearing without warning. So some care must be taken using the Track mode.
 
 ## Wind Mode
 You might have a wind unit on your mast that gives you the direction the wind comes from, relative to the bow. If this so-called _wind angle_ is not corrected for your own speed, it is the _apparent wind angle_. There are reasons to steer by apparent wind angle, to keep the apparent wind angle constant. If you are sailing close-hauled, for example, you might want to benefit from wind shifts or at least prevent your boat from stalling when the wind shifts towards the bow. 
