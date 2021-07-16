@@ -112,22 +112,22 @@ Basic idea when you hit tack <br>https://forum.openmarine.net/showthread.php?tid
 
 These setting result from the rudder calibration procedure https://pypilot.org/wiki/doku.php?id=calibration, in case you have a rudder feedback sensor. I'll leave it here because this might become topical with the advent of the 'absolute' pypilot algorithm.
 
-| rudder.nonlinearity | default: 0; screen: 
+| rudder.nonlinearity | default: 0; screen: , EEPROM
  -- | :-- 
 | | 
 
 
-| rudder.offset | default: 0; screen: 
+| rudder.offset | default: 0; screen: , EEPROM
  -- | :-- 
 | | 
 
 
-| rudder.range | default: 45; screen: Calibration screen
+| rudder.range | default: 45; screen: Calibration screen, EEPROM
  -- | :-- 
 | |
 
 
-| rudder.scale | default: 100; screen: 
+| rudder.scale | default: 100; screen: , EEPROM
  -- | :-- 
 | | 
 
@@ -147,12 +147,12 @@ These setting result from the rudder calibration procedure https://pypilot.org/w
 | | According to the code of servo.py, this compensates the motor speed for fluctuating battery voltage (!).
 
 
-| servo.current.factor | default: 1; screen: Client
+| servo.current.factor | default: 1; screen: Client, EEPROM
  -- | :-- 
 | | You can fine tune the current reading with this one. Tricky thing to do - use pypilot_scope to plot servo.current, and be very quick reading an amp meter in the power supply line of pypilot while moving the motor; then calculate a factor.
 
 
-| servo.current.offset | default: 0; screen: Client
+| servo.current.offset | default: 0; screen: Client, EEPROM
  -- | :-- 
 | | See servo.current.factor. Offset, what can I say.
 
@@ -167,33 +167,33 @@ These setting result from the rudder calibration procedure https://pypilot.org/w
 | | Not visible in any screen, but apparently it counts the servo faults. That's a diagnostic 
 
 
-| servo.gain | default: 1; screen: Client
+| servo.gain | default: 1; screen: Client, EEPROM
  -- | :-- 
 | | Effectively an overall gain, although it has to do with the servo speed. It defaults to 1, so changing to 2 or 3 will get much more response. The servo gain was added for extremely fast/slow motors and also a way to change wires.<br>https://forum.openmarine.net/showthread.php?tid=1924&pid=9789#pid9789<br>https://forum.openmarine.net/showthread.php?tid=2657&pid=14394#pid14394
 
 
 
-| servo.max_controller_temp | default: 60; screen: Client
+| servo.max_controller_temp | default: 60; screen: Client, EEPROM
  -- | :-- 
 | | In degrees C, when the NTC measures a temperature higher than this, it shuts down pypilot with an OVERTEMP servo flag. Saved me once, when I fried my H-Bridge.
 
 
-| servo.max_current | default: 7; screen: Configuration screen
+| servo.max_current | default: 7; screen: Configuration screen, EEPROM
  -- | :-- 
 | | If the current used by the motor exceeds the max_current, it will stop the motor and raise a FWD_FAULT or REV_FAULT flag. This also works as a rudimentary end-of-travel stall mechanism. If max_current is set too high, the overcurrent will not trigger if the motor stalls. If too low, it will trigger by mistake. Pypilot temporarily increases this value to get an engine 'unstuck' when it has reached the end of travel.<br>https://forum.openmarine.net/showthread.php?tid=3361&pid=18829#pid18829<br>https://forum.openmarine.net/showthread.php?tid=2078&pid=19068#pid19068
 
 
-| servo.max_motor_temp | default: 60; screen: Client
+| servo.max_motor_temp | default: 60; screen: Client, EEPROM
  -- | :-- 
 | | See servo.max_controller_temp. 
 
 
-| servo.max_slew_speed | default: 18; screen: Configuration screen
+| servo.max_slew_speed | default: 18; screen: Configuration screen, EEPROM
  -- | :-- 
 | | acceleration ( setting lower will reduce current spikes but also responsiveness, this setting can affect the servo.max_current setting)<br>https://forum.openmarine.net/showthread.php?tid=3361&pid=18829#pid18829
 
 
-| servo.max_slew_slow | default: 28; screen: Configuration screen
+| servo.max_slew_slow | default: 28; screen: Configuration screen, EEPROM
  -- | :-- 
 | | deceleration, see servo.max_slew_speed
 
@@ -209,12 +209,12 @@ These setting result from the rudder calibration procedure https://pypilot.org/w
 | | No references found on the forum. From the naming and code in servo.py it can be deduced that it is related to the PID control mechanism that brings the rudder into a certain position. I'll leave it here because this might become topical with the advent of the 'absolute' pypilot algorithm.
 
 
-| servo.speed.max | default: 100; screen: Configuration screen
+| servo.speed.max | default: 100; screen: Configuration screen, EEPROM
  -- | :-- 
 | | the maximum movement speed, usually always 100. If you had a 24 volt system and motor controller and 12 volt motor you could use 50 to avoid burning it out <br>https://forum.openmarine.net/showthread.php?tid=3361&pid=18829#pid18829
 
 
-| servo.speed.min | default: 100; screen: Configuration screen
+| servo.speed.min | default: 100; screen: Configuration screen, EEPROM
  -- | :-- 
 | | the minimum continuous speed. This can also generally be set to 100 to get the best performance. As it is reduced the noise of the ram decreases but generally at the expense of power consumption, especially on high friction drives. If this is too low, the efficiency is worse. How much worse depends on the type of motor and drive. For lead screws use 80-100, for more efficient drives like ball screws you can go down to 50. <br>https://forum.openmarine.net/showthread.php?tid=3361&pid=18829#pid18829
 
@@ -225,12 +225,12 @@ These setting result from the rudder calibration procedure https://pypilot.org/w
 
 
 
-| servo.voltage.factor | default: 1; screen: Client
+| servo.voltage.factor | default: 1; screen: Client, EEPROM
  -- | :-- 
 | | This can be used to fine tune the voltage reading in the Statistics screen. If your controller voltage is beyond certain values, you will get a BAD_VOLTAGE server flag and your pypilot will not work. If the voltage is really way off, you have a bad configuration of your voltage divider resistors so you need to go back to the soldering iron.
 
 
-| servo.voltage.offset | default: 0; screen: Client
+| servo.voltage.offset | default: 0; screen: Client, EEPROM
  -- | :-- 
 | | See above: servo.voltage.factor
 
