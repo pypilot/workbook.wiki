@@ -221,23 +221,7 @@ These setting result from the rudder calibration procedure https://pypilot.org/w
 
 | servo.use_eeprom | default:  true; screen: 
  -- | :-- 
-| | Some servo settings, like rudder calibration, slew speeds, max current and a few others are stored on the motor controller's eeprom. This way the motor specific settings are not lost if you upgrade, and if you have two motor controllers and two motors you could use the backup one with different settings. Disables reading the values from the motor controller, if you change it to "False". If you do this and e.g. set the slew values in the config, they will be used and the motor controller will not be read. You might try this if you have trouble with the slew getting reverted. <br>https://forum.openmarine.net/showthread.php?tid=3042&pid=16726#pid16726<br>https://forum.openmarine.net/showthread.php?tid=2212&pid=11625#pid11625<br> these eeprom parameters are: servo.max_current
-servo.max_controller_temp
-servo.max_motor_temp
-servo.max_slew_speed
-servo.max_slew_slow
-servo.sensors.rudder.scale
-servo.sensors.rudder.nonlinearity
-servo.sensors.rudder.offset
-servo.sensors.rudder.range
-servo.current.factor
-servo.current.offset
-servo.voltage.factor
-servo.voltage.offset
-servo.speed.min
-servo.speed.max
-servo.gain
-servo.clutch_pwm
+| | Some servo settings, like rudder calibration, slew speeds, max current and a few others are stored on the motor controller's eeprom. This way the motor specific settings are not lost if you upgrade, and if you have two motor controllers and two motors you could use the backup one with different settings. Disables reading the values from the motor controller, if you change it to "False". If you do this and e.g. set the slew values in the config, they will be used and the motor controller will not be read. You might try this if you have trouble with the slew getting reverted. <br>https://forum.openmarine.net/showthread.php?tid=3042&pid=16726#pid16726<br>https://forum.openmarine.net/showthread.php?tid=2212&pid=11625#pid11625<br> these eeprom parameters are: servo.max_current, servo.max_controller_temp, servo.max_motor_temp, servo.max_slew_speed, servo.max_slew_slow, servo.sensors.rudder.scale, servo.sensors.rudder.nonlinearity, servo.sensors.rudder.offset, servo.sensors.rudder.range, servo.current.factor, servo.current.offset, servo.voltage.factor, servo.voltage.offset, servo.speed.min, servo.speed.max, servo.gain, servo.clutch_pwm
 
 
 
