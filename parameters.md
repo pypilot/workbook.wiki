@@ -110,7 +110,7 @@ Basic idea when you hit tack <br>https://forum.openmarine.net/showthread.php?tid
  -- | :-- 
 | | 
 
-These setting result from the rudder calibration procedure https://pypilot.org/wiki/doku.php?id=calibration, in case you have a rudder feedback sensor. I'll leave it here because this might become topical with the advent of the 'absolute' pypilot algorithm.
+The following settings (rudder.*) result from the rudder calibration procedure https://pypilot.org/wiki/doku.php?id=calibration, in case you have a rudder feedback sensor. I'll leave it here because this might become topical with the advent of the 'absolute' pypilot algorithm.
 
 | rudder.nonlinearity | default: 0; screen: , EEPROM
  -- | :-- 
