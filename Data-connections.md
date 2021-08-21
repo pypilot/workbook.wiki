@@ -66,6 +66,8 @@ One very special option is the **Forward NMEA** checkbox in the OpenCPN pypilot 
 
 **Serial interfaces** also consume NMEA messages. For instance, you can plug a NMEA0183-to-USB port into your machine with a wind vane attached to it, the linux kernel will register this as a serial interface, and pypilot will scan it, probe it with 4800 and 38400 baud, and use its information. This also applies to the native UART interface if that is free. As for **providing** NMEA messages over serial interfaces; this seems not to be done. 
 
+Which serial interfaces are probed is governed by the optional configuration files ~/.pypilot/blacklist_serial_ports and ~/.pypilot/serial_ports, the latter effectively being a whitelist. For more details, see https://pypilot.org/wiki/doku.php?id=pypilot
+
 ## SignalK messages
 Until recently, making these external data connections with NMEA messages over TCP port 20220 was the only option. Recently, a more modern option has become available, and this is signalk. I’ll explain more about signalk later, but if you have it set up properly, all communication of nautical data is automatically taken care of. From the pypilot perspective, this is zero configuration. From the signalk’s perspective, you must make sure mdns is switched on in the Server settings, and you must approve the Access Request in the signalk Security menu.
 
