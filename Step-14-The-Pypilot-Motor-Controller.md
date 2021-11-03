@@ -25,7 +25,7 @@ Please note that RxD and TxD are crossed. This is a point-to-point connection, a
 
 Once hooked up to the raspberry, it is very likely that the RxD led on the arduino will burn continuously, in addition to the power led. This means that the UART has not been set up on your raspberry. 
 
-To fix this, click Raspberry -> Preferences -> Raspberry Pi Configuration, click the Interfaces tab, check Serial Port, Uncheck Serial Console, Click OK, don't reboot yet.
+To fix this, click Raspberry -> Preferences -> Raspberry Pi Configuration, click the Interfaces tab, check Serial Port, uncheck Serial Console, Click OK, don't reboot yet.
 
 <p align="center"><img width="70%" src="https://user-images.githubusercontent.com/17980560/111851375-2f8bb100-8913-11eb-9cb0-82ec5b7084d2.png"></p>
 
@@ -33,9 +33,9 @@ Then, go to Raspberry->Openplotter->Serial, and click on UART. It will turn grey
 
 <p align="center"><img width="70%" src="https://user-images.githubusercontent.com/17980560/111850508-c7d46680-8910-11eb-94ab-4915599029fc.png"></p>
 
-After the reboot the RxD light on the arduino should be off *). Then you can run pypilot on the console and check the output. You should see that it finds an arduino controller on the /dev/ttyAMA0 interface. At that point, the Rxd and Txd lights on the arduino should blink very quickly, like 4 blinks per second. All your pypilot user interfaces should indicate the presence of a motor controller.
+After the reboot the RxD light on the arduino should be OFF *). Then you can run pypilot on the console and check the output. You should see that it finds an arduino controller on the /dev/ttyAMA0 interface. At that point, the Rxd and Txd lights on the arduino should blink very quickly, like 4 blinks per second. All your pypilot user interfaces should indicate the presence of a motor controller.
 
 ---
-1) If the RxD line on the arduino is still continuously on, check /boot/config.txt again. There have been cases where the GPIO14 pin was used by the gpio-fan overlay. If that is the case, disable that line.
+1) If the RxD line on the arduino is still continuously ON, check /boot/config.txt again. There have been cases where the GPIO14 pin was used by the gpio-fan overlay. If that is the case, disable that line.
 
  * [Step 15: Understanding motor.ino](Step-15-Understanding-motor.ino)
