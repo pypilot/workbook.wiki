@@ -33,7 +33,7 @@ Then, go to Raspberry->Openplotter->Serial, and click on UART. It will turn grey
 
 <p align="center"><img width="70%" src="https://user-images.githubusercontent.com/17980560/111850508-c7d46680-8910-11eb-94ab-4915599029fc.png"></p>
 
-After the reboot the RxD light on the arduino should be OFF *). Then you can run pypilot on the console and check the output. You should see that it finds an arduino controller on the /dev/ttyAMA0 interface. At that point, the Rxd and Txd lights on the arduino should blink very quickly, like 4 blinks per second. All your pypilot user interfaces should indicate the presence of a motor controller.
+After the reboot the RxD light on the arduino should be OFF *). Then you can run pypilot on the console and check the output. You should see that it probes, then finds an arduino controller on the /dev/ttyAMA0 interface. At that point, the Rxd and Txd lights on the arduino should blink very quickly, like 4 blinks per second. All your pypilot user interfaces should indicate the presence of a motor controller.
 
 ---
 1) If the RxD line on the arduino is still continuously ON, check /boot/config.txt again. There have been cases where the GPIO14 pin was used by the gpio-fan overlay. If that is the case, disable that line.
