@@ -29,7 +29,7 @@ To fix this, click Raspberry -> Preferences -> Raspberry Pi Configuration, click
 
 <p align="center"><img width="70%" src="https://user-images.githubusercontent.com/17980560/111851375-2f8bb100-8913-11eb-9cb0-82ec5b7084d2.png"></p>
 
-Then, go to Raspberry->Openplotter->Serial, and click on UART. It will turn grey and beg for a reboot. This action is equivalent to adding dtoverlay=disable-bt to /boot/config.txt:
+Then, go to Raspberry->Openplotter->Serial, and click on UART. It will turn grey and beg for a reboot. This action is equivalent to adding `dtoverlay=disable-bt` to /boot/config.txt:
 
 <p align="center"><img width="70%" src="https://user-images.githubusercontent.com/17980560/111850508-c7d46680-8910-11eb-94ab-4915599029fc.png"></p>
 
