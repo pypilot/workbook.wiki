@@ -69,7 +69,7 @@ One very special option is the **Forward NMEA** checkbox in the OpenCPN pypilot 
 Which serial interfaces are probed is governed by the optional configuration files ~/.pypilot/blacklist_serial_ports and ~/.pypilot/serial_ports, the latter effectively being a whitelist. For more details, see https://pypilot.org/wiki/doku.php?id=pypilot. These files should contain full device paths, e.g. /dev/ttyUSB0 and are case sensitive. Alias names can also be used, e.g. /dev/ttyOP_n2k.
 
 ## SignalK messages
-Until recently, making these external data connections with NMEA messages over TCP port 20220 was the only option. Recently, a more modern option has become available, and this is signalk. I’ll explain more about signalk later, but if you have it set up properly, all communication of nautical data is automatically taken care of. From the pypilot perspective, this is zero configuration. From the signalk’s perspective, you must make sure mdns is switched on in the Server settings, and you must approve the Access Request in the signalk Security menu.
+Until recently, making these external data connections with NMEA messages over TCP port 20220 was the only option. Recently, a more modern option has become available, and this is signalk. I’ll explain [more about signalk](https://github.com/pypilot/workbook/wiki/Step-13-SignalK-connections) later, but if you have it set up properly, all communication of nautical data is automatically taken care of. From the pypilot perspective, this is zero configuration. From the signalk’s perspective, you must make sure mdns is switched on in the Server settings, and you must approve the Access Request in the signalk Security menu.
 
 
 ***
