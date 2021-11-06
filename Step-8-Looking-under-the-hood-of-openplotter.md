@@ -63,7 +63,7 @@ gps process 4267
 made imu process realtime
 […] etc.
 ```
-Remember: if you have a problem, and no-one else can help you, run pypilot (or any other console script) at the prompt. Carefully read the output: pypilot is talking to you so you'd better listen. If you want to post the output on the forum, it's best to save it in a text file, then attach the text file to a forum post. Unless it's a short snipplet. In that case, put it between code tags, so a reader knows you are serious, and you are helping them to help you.
+Remember: **if you have a problem, and no-one else can help you, run pypilot** (or any other console script) **at the prompt**. Carefully read the output: pypilot is talking to you so you'd better listen. If you want to post the output on the forum, it's best to save it in a text file, then attach the text file to a forum post. Unless it's a short snipplet. In that case, put it between code tags, so a reader knows you are serious, and you are helping them to help you.
 
 ## Processes
 The quickest test of all, is to look for **processes** that are started by the pypilot scripts. If it does not look like this, you have something to think about for yourself:
