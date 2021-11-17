@@ -3,7 +3,7 @@ The HAT interface is primarily a **software module** that supports the raspberry
 
 To enable the interface, type `sudo systemctl enable pypilot_hat`.
 
-To make it work without the hat arduino, edit `/etc/systemd/system/pypilot_hat.service` and change '44444' into 'none'
+To make it work without the hat arduino (more about this later), edit `/etc/systemd/system/pypilot_hat.service` and change '44444' into 'none'
 
 Then it should look like this:
 ```
