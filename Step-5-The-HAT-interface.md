@@ -1,4 +1,4 @@
-#Software module
+# Software module
 The HAT interface is primarily a software module that supports the raspberry's GPIO pins for keys, an LCD screen, and an infrared (IR) interface. 
 
 To enable the interface, type `sudo systemctl enable pypilot_hat`.
