@@ -33,7 +33,7 @@ The pypilot_hat software module can be **manually configured** by editing ~/.pyp
 This pypilot_hat software module also provides a **web interface** at socket :33333 that can be used to configure these same things. Note that the web interface at port :33333 has a startup delay of 30 seconds.
 
 ### Hardware
-The pypilot_hat software module can also connect to an **extra arduino** that additionally provides a RF433 wireless remote, NMEA0183 I/O and a buzzer. This extra arduino would need to be programmed with the hat.ino sketch. The reference schematics for this hardware is at https://pypilot.org/schematics/pypilot_tinypilot.pdf. This hardware module can be bought ready-made at the pypilot web shop.
+The pypilot_hat software module can also connect to an **extra arduino** that additionally provides a RF433 wireless remote, NMEA0183 I/O and a buzzer. This extra arduino would need to be programmed with the hat.ino sketch. The reference schematics for this hardware is at https://pypilot.org/schematics/pypilot_tinypilot.pdf. 
 
 A few notes to interpret this diagram:
 * The communication between this extra HAT arduino and the raspberry is the MISO and MOSI signals. 
@@ -41,7 +41,8 @@ A few notes to interpret this diagram:
 
 The main reason for this extra HAT arduino is to offload the raspberry. Besides, the signal that comes out the RF433 module is serial, but too long in term of bits and too non-standard to be handled by a standard UART. It needs to be sampled (as in bitbanging) and there is no way the raspberry could do that as well.
 
-
+### Pypilot Hat
+This hardware module as described in the reference schematics can be bought ready-made [at the pypilot web shop](https://pypilot.org/store/index.php?rt=product/product&path=71&product_id=132).
 
 
 
