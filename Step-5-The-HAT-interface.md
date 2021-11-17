@@ -1,6 +1,9 @@
+#Software module
+The HAT interface is primarily a software module that supports the raspberry's GPIO pins for keys, an LCD screen, and an infrared (IR) interface. 
+
 To enable the interface, type `sudo systemctl enable pypilot_hat`.
 
-To make it work without the hat, edit `/etc/systemd/system/pypilot_hat.service` and change '44444' into 'none'
+To make it work without the hat arduino, edit `/etc/systemd/system/pypilot_hat.service` and change '44444' into 'none'
 
 Then it should look like this:
 ```
@@ -24,9 +27,16 @@ apply ('gpio23', 2) 168451.776693334
 apply ('gpio23', 0) 168451.776797443
 ```
 
-Note that the web interface at port :33333 has a startup delay of 30 seconds.
+# Configuration
+The pypilot_hat software module can be manually configured by editing ~/.pypilot/hat.conf. For instance, if you don't have an infrared sensor, set pi.ir to False in this file.
 
-If you don't have an infrared sensor, set pi.ir to False in ~/.pypilot/hat.conf
+This pypilot_hat software module also provides a web interface at socket :33333 that can be used to configure these same things. Note that the web interface at port :33333 has a startup delay of 30 seconds.
+
+#Hardware
+Moreover, the pypilot_hat software module can also connect to an extra arduino that provides a RF433 wireless remote, NMEA0183 I/O and a buzzer. This extra arduino would need to be programmed with the hat.ino sketch. The reference schematics for this hardware is at https://pypilot.org/schematics/pypilot_tinypilot.pdf. To interpret this diagram, the communication between this extra HAT arduino and the raspberry is the MISO and MOSI signals. The RF433 module comes in at J9, pin2, as DATA and connects to the HAT arduino on PD2. The reason for this extra arduino is to offload the raspberry. Besides, the signal that comes out the RF433 module is serial, but too long in term of bits and too non-standard to be handled by a standard UART. It needs to be sampled (as in bitbanging) and there is no way the raspberry could do that as well.
+
+
+
 
 
 ***
