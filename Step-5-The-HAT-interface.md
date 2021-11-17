@@ -37,7 +37,7 @@ The pypilot_hat software module can also connect to an **extra arduino** that ad
 
 A few notes to interpret this diagram:
 * The communication between this extra HAT arduino and the raspberry is the MISO and MOSI signals. 
-* The RF433 module comes in at J9, pin2, as DATA and connects to the HAT arduino on PD2. 
+* The RF433 signal comes in at J9, pin2, as DATA and connects to the HAT arduino on PD2. 
 
 The main reason for this extra HAT arduino is to offload the raspberry. Besides, the signal that comes out the RF433 module is serial, but too long in term of bits and too non-standard to be handled by a standard UART. It needs to be sampled (as in bitbanging) and there is no way the raspberry could do that as well.
 
