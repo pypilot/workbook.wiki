@@ -39,7 +39,7 @@ A few notes to interpret this diagram:
 * The communication between this extra HAT arduino and the raspberry takes place via SPI, that is, the MISO, MOSI, SCK and AR_SS (CE1) signals. 
 * The RF433 signal comes in at J9, pin2, as DATA and connects to the HAT arduino on PD2. 
 * An additional line from the pi's GPIO16 to the arduino's RESET allows the pi to reset the arduino and upload the (equivalent of hat.ino) software to it with [make upload](https://github.com/pypilot/pypilot/blob/master/arduino/hat/Makefile).
-* There is an i2c eeprom in the schematics. If attached, the pypilot_hat software module will read it and use the hardware specifications from it. Without it, it assumes the hardware described in hat.conf. This mechanism allows for the Pypilot Hat hardware to be installed and work without additional configuration, that is, hardware autodetection.
+* There is an [i2c eeprom](https://pdf1.alldatasheet.com/datasheet-pdf/view/173851/CATALYST/CAT24C32.html) in the schematics. If attached, the pypilot_hat software module will read it and use the hardware specifications from it. Without it, it assumes the hardware described in hat.conf. This mechanism allows for the Pypilot Hat hardware to be installed and work without additional configuration, that is, hardware autodetection.
 
 The main reason for this extra HAT arduino is to offload the raspberry. Besides, the signal that comes out the RF433 module is serial, but too long in term of bits and too non-standard to be handled by a standard UART. It needs to be sampled (as in bitbanging) and there is no way the raspberry could do that as well.
 
