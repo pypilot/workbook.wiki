@@ -22,9 +22,8 @@ When it’s done, you will see a new menu item Raspberry&#8594;Openplotter&#8594
 <p align="center"><img width="80%" src="https://user-images.githubusercontent.com/17980560/112214726-d2983f80-8c1f-11eb-8a0f-6716891fa542.png"/>
 <br><i>good</i></p>
 
-<table border="1" width="100%"><tr><td>
 ## PLEASE NOTE:
-
+<table border="1" width="100%"><tr><td>
 At the time of writing, the openplotter install as described above still yields a very old version of pypilot (0.16) which is incompatible with other software components. I'm deliberately vague here, because you are supposed to read carefully through all the steps of this workbook, and not stop at this step. So carry on reading - later you will find out how to update the archaic version that is installed by openplotter with the latest version of pypilot.</td></tr></table>
 
 ***
