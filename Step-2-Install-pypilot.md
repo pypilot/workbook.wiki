@@ -22,7 +22,7 @@ When it’s done, you will see a new menu item Raspberry&#8594;Openplotter&#8594
 <p align="center"><img width="80%" src="https://user-images.githubusercontent.com/17980560/112214726-d2983f80-8c1f-11eb-8a0f-6716891fa542.png"/>
 <br><i>good</i></p>
 
-<table border=1 width=100%><tr><td> tralala </td></tr></table>
+<table border="1" width="100%"><tr><td> <li> PLEASE NOTE</td></tr></table>
 
 ***
 
