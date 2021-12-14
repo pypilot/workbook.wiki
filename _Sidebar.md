@@ -40,3 +40,4 @@ Pypilot Workbook
 - [Feedback](Feedback)
 - [Todo](Todo)
 - [Finally](Finally)
+- [Autopilot Route Plugin](Autopilot-Route-Plugin)
