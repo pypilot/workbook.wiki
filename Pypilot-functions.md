@@ -26,11 +26,11 @@ Second thing to mention is the **gains** of the steering mechanism. They determi
 So to use compass mode, you need to make sure your compass has been calibrated, and your gains are set properly. More about both of them later.
 
 ## GPS Mode
-Another autopilot mode is the GPS mode. In this mode, the course is based on true north rather than magetic north.
+Another autopilot mode is the GPS mode. In this mode, the course is based on true north rather than magnetic north. To be precise, the IMU compass heading is continuously corrected by the COG (course over ground) that comes from the GPS. You will steer an stable course over ground. 
 
-If APB messages from a plotter are regularly sent, pypilot follows a track as the heading to hold is continuously updated from the plotter.
+If also APB messages from a plotter are regularly sent, pypilot will follow a track as the heading to hold is continuously updated from the plotter. So you can only follow a track in GPS mode.
 
-Plotter software like opencpn will send out track information for subsequent segments of a route. If you create a route in opencpn and activate the route, pypilot will pick it up and enable the Track mode, so you can select it. pypilot will normally be forced to follow a track when activated, to allow you to choose compass mode with an active route, you should set the "talker id" to 'GP' for the opencpn connection rather than the default.  Also, when you pass a waypoint, pypilot will flick to the new bearing without warning. So some care must be taken using the Track mode.
+Plotter software like opencpn will send out track information for subsequent segments of a route. If you create a route in opencpn and activate the route, pypilot will pick it up and automatically enable the GPS mode. Pypilot will normally be forced to follow a track when activated. To allow you to choose compass mode with an active route, you should set the "talker id" to 'GP' for the opencpn connection rather than the default.  Also, when you pass a waypoint, pypilot will flick to the new bearing without warning. So some care must be taken using the GPS mode.
 
 ## Wind Mode
 You might have a wind unit on your mast that gives you the direction the wind comes from, relative to the bow. If this so-called _wind angle_ is not corrected for your own speed, it is the _apparent wind angle_. There are reasons to steer by apparent wind angle, to keep the apparent wind angle constant. If you are sailing close-hauled, for example, you might want to benefit from wind shifts or at least prevent your boat from stalling when the wind shifts towards the bow. 
