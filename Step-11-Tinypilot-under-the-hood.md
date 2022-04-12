@@ -46,7 +46,7 @@ But if you understood the previous paragraph, you already know that upgrading py
 
 > NOTE: this works if you specified DHCP in the tinypilot wi-fi settings. If you specified a fixed ip address (Client Mode Address), you will get the message `fatal: Unable to look up github.com (port 9418) (Temporary failure in name resolution)`. Understandable, because you have not specified a fixed dns and gateway yet. Make sure there's `nameserver 8.8.8.8` in `/etc/resolve.conf`, and specify a default gateway e.g. `sudo route add default gw 10.10.10.1`
 
-If you done all this, run this code to update pypilot. This is best done line by line, and capture the output of each command as forensic evidence in a text file, that you save with the current date in the filename.
+If you have done all this, run the code below to update pypilot. This is best done line by line, and it is best capture the output of each command as forensic evidence in a text file, that you save with the current date in the filename:
 ```
 cd
 mkdir pypilot-update
