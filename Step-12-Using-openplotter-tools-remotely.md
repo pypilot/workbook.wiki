@@ -1,15 +1,13 @@
 As said before, the tools on openplotter default to connect to the pypilot on _localhost_. They can, however, be used on a _remote_ pypilot. This is useful when you want to connect to an attached tinypilot.
 
 This applies to the following scripts:
-* pypilot_client [-s ip-address]
+* pypilot_client [-s] [ip-address]
 * pypilot_client_wx [ip-address]
 * pypilot_calibration [ip-address]
 * pypilot_control [ip-address]
 * pypilot_scope [ip-address]
 
-After a successful connection to a remote pypilot, the IP address is stored in the file ~/.pypilot/pypilot_client.conf. Any subsequent invocation of any of the scripts above will default to that IP address. 
-
-For remote access, pypilot_client needs to be invoked with -s <IP-address>. For the other scripts, the -s switch is not needed.
+> When pypilot_client is invoked with the -s switch, the IP address is stored in the file ~/.pypilot/pypilot_client.conf. Any subsequent invocation of any of the scripts above will default to that IP address. 
 
 Example:
 
