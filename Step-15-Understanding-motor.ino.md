@@ -1,6 +1,6 @@
 Motor.ino can be a daunting piece of software. I don't have classical understanding of it either. This is what I do know.
 
-The mechanism that is at work is 'interrupt-driven pwm', and if you really want to understand the code, you have to google this first. It has to do with on-chip hardware timers that force the processor to interrupt whatever it's doing and jump to the code that has been defined as the 'interrupt handler'. You can spend your whole career doing software without running into it.
+The mechanism that is at work is 'interrupt-driven pwm', and if you really want to understand the code, you have to google this first. It has to do with on-chip hardware timers that force the processor to interrupt whatever it's doing and jump to the code that has been defined as the 'interrupt handler'. You can spend your whole career doing software without running into interrupts, so don't feel bad if this is new to you.
 
 The output that it generates on the arduino data pins is quite generic and should cater for a range of motor drivers. The end of this page will list proven recipes based on the standard motor.ino. Rather than trying to tweak motor.ino, the pypilot builder is encouraged to use a proven driver that works with the standard motor.ino.
 
