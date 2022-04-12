@@ -26,7 +26,7 @@ Second thing to mention is the **gains** of the steering mechanism. They determi
 So to use compass mode, you need to make sure your compass has been calibrated, and your gains are set properly. More about both of them later.
 
 ## GPS Mode
-Another autopilot mode is the GPS mode. In this mode, the course is based on true north rather than magnetic north. To be precise, the IMU compass heading is continuously corrected by the COG (course over ground) that comes from the GPS. You will steer an stable course over ground. 
+Another autopilot mode is the GPS mode. In this mode, the course is based on true north rather than magnetic north. To be precise, the IMU compass heading is continuously corrected by the COG (course over ground) that comes from the GPS. You will steer an stable course over ground. Take a moment to realize that this does correct for drift and current.
 
 If also APB messages from a plotter are regularly sent, pypilot will follow a track as the heading to hold is continuously updated from the plotter. So you can only follow a track in GPS mode.
 
