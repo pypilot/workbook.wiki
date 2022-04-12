@@ -38,10 +38,13 @@ configuration under .pypilot/, which links to /mnt/mmcblk0p2/.pypilot/
 ## Upgrade pypilot on tinypilot
 The easiest way to upgrade tinypilot is to **download the latest tinypilot image** from https://pypilot.org and burn it on the SD card. Take a new SD card so you can roll back to the previous is there is a problem. It should be noted, however, that the latest tinypilot image does not guarantee the latest pypilot sofftware patches. 
 
-But if you understood the previous paragraph, you already know that upgrading pypilot on tinypilot is essentially the same as replacing pypilot.tcz with a new version. Now read this carefully:
+But if you understood the previous paragraph, you already know that upgrading pypilot on tinypilot is essentially the same as replacing pypilot.tcz with a new version. Now read this carefully, and let it sink into your system:
+
 >To make a new pypilot.tcz file, clone pypilot from github and run pypilot.build.
 
-**Connecting tinypilot to the internet** - To clone, tinypilot needs to be connected to the internet. If it is connected as a client to the openplotter wi-fi access point, and openplotter is connected to the internet with a cable (or, on the boat, with a USB-tether to your smart phone), you can clone directly from the tinypilot. NOTE: this works if you specified DHCP in the tinypilot wi-fi settings. If you specified a fixed ip address (Client Mode Address), you will get the message `fatal: Unable to look up github.com (port 9418) (Temporary failure in name resolution)`. Understandable, because you have not specified a fixed dns and gateway yet. Make sure there's `nameserver 8.8.8.8` in `/etc/resolve.conf`, and specify a default gateway e.g. `sudo route add default gw 10.10.10.1`
+**Connecting tinypilot to the internet** - To clone, tinypilot needs to be connected to the internet. If it is connected as a client to the openplotter wi-fi access point, and openplotter is connected to the internet with a cable (or, on the boat, with a USB-tether to your smart phone), you can clone directly from the tinypilot. 
+
+> NOTE: this works if you specified DHCP in the tinypilot wi-fi settings. If you specified a fixed ip address (Client Mode Address), you will get the message `fatal: Unable to look up github.com (port 9418) (Temporary failure in name resolution)`. Understandable, because you have not specified a fixed dns and gateway yet. Make sure there's `nameserver 8.8.8.8` in `/etc/resolve.conf`, and specify a default gateway e.g. `sudo route add default gw 10.10.10.1`
 
 If you done all this, run this code to update pypilot. This is best done line by line, and capture the output of each command as forensic evidence in a text file, that you save with the current date in the filename.
 ```
