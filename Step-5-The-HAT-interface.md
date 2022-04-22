@@ -1,5 +1,5 @@
 ### Software module
-The HAT interface is primarily a **software module** that supports the raspberry's GPIO pins for keys, an LCD screen, and an infrared (IR) interface. 
+The HAT interface is primarily a **software module** that supports the raspberry's GPIO pins for keys, an LCD screen, an infrared (IR) and a RF433 interface. 
 
 To enable the interface, type `sudo systemctl enable pypilot_hat`.
 
@@ -41,7 +41,7 @@ A few notes to interpret this diagram:
 * An additional line from the pi's GPIO16 to the arduino's RESET allows the pi to reset the arduino and upload the (equivalent of hat.ino) software to it with [make upload](https://github.com/pypilot/pypilot/blob/master/arduino/hat/Makefile).
 * There is an [i2c eeprom](https://pdf1.alldatasheet.com/datasheet-pdf/view/173851/CATALYST/CAT24C32.html) in the schematics. If attached, the pypilot_hat software module will read it and use the hardware specifications from it. Without it, it assumes the hardware described in hat.conf. This mechanism allows for the Pypilot Hat hardware to be installed and work without additional configuration, that is, hardware autodetection.
 
-The main reason for this extra HAT arduino is to offload the raspberry. Besides, the signal that comes out the RF433 module is serial, but too long in term of bits and too non-standard to be handled by a standard UART. It needs to be sampled (as in bitbanging) and there is no way the raspberry could do that as well.
+The main reason for this extra HAT arduino is to offload the raspberry. Besides, the signal that comes out the RF433 module is serial, but too long in term of bits and too non-standard to be handled by a standard UART. It needs to be sampled (as in bitbanging) and there is no way the raspberry could do that as well, next to being autopilot and all.
 
 ### Pypilot Hat
 This hardware module as described in the reference schematics can be bought ready-made [at the pypilot web shop](https://pypilot.org/store/index.php?rt=product/product&path=71&product_id=132).
