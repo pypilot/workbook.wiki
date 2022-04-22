@@ -1,7 +1,7 @@
 ### Software module
 The HAT interface is primarily a **software module** that supports the raspberry's GPIO pins for keys, an LCD screen, an infrared (IR) and an RF433 interface. 
 
-To enable the module, type `sudo systemctl enable pypilot_hat` and `sudo systemctl start pypilot_hat` (on the tinypilot, replace `systemctl` with `sv`).
+To enable the module, type `sudo systemctl enable pypilot_hat` and `sudo systemctl start pypilot_hat` (on the [tinypilot](Step-11-Tinypilot-under-the-hood) distribution, replace `systemctl` with `sv`).
 
 To make it work without the additional hat arduino (more about this later), you might have to edit `/etc/systemd/system/pypilot_hat.service` and change '44444' into 'none'.
 
