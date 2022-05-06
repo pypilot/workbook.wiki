@@ -65,6 +65,8 @@ made imu process realtime
 ```
 Remember: **if you have a problem, and no-one else can help you, run pypilot** (or any other console script) **at the prompt**. Carefully read the output: pypilot is talking to you so you'd better listen. If you want to post the output on the forum, it's best to save it in a text file, then attach the text file to a forum post. Unless it's a short snipplet. In that case, put it between code tags, so a reader knows you are serious, and you are helping them to help you.
 
+So, once again, Pypilot runs either in the background or at the prompt. You cannot have it both at the same time. When it runs in the background, it runs 'as a service', and to run it at the prompt, you first have to stop the service. To stop the service, under raspbian you type 'sudo systemctl stop pypilot', under tinypilot you say 'sudo sv stop pypilot'. After you have done that, you can run pypilot at the prompt, by typing 'pypilot'. Capture the output any way you can, if even by videoing it with your phone, as a last resort, but I hope you know how to make screendumps and capturing text output. That output is the key to effective help on this forum. Without that, everyone here is shooting ducks in the dark.
+
 ## Processes
 The quickest test of all, is to look for **processes** that are started by the pypilot scripts. If it does not look like this, you have something to think about for yourself:
 ```
