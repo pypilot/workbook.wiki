@@ -9,7 +9,7 @@ To get the sketch onto the Arduino, the easiest way is to do it with a USB cable
 * The Linux way is explained in the github readme. It requires a program called avrdude that is not on the openplotter image, so you would have to install it with `sudo apt-get install avrdude`. Don't forget `sudo apt install arduino` as well.
 * The windows way requires the download and installation of the [Arduino IDE](https://www.arduino.cc/en/software/). Put the two files in a directory called ‘motor’, double-click on motor.ino, in the Arduino IDE Tools menu set Board=Arduino Nano, Processor=ATMega328P, set the com-port, and hit Upload (CTRL U). 
 
-When the tool says 'upload completed', the next step is to connect your arduino to the pypilot. The easiest way to hook up a Nano to your pypilot is to use the same USB cable that you programmed it with. Like this:
+When the tool says 'upload completed', the next step is to connect your arduino to the pypilot. The easiest way to hook up a Nano to your pypilot is to use the same USB cable that you programmed it with *). Like this:
  
 <p align="center"><img width="70%" src="https://user-images.githubusercontent.com/17980560/110981993-44db6b00-8368-11eb-8876-92fadeb8c170.png"/></p>
 
@@ -22,5 +22,7 @@ We are doing this step just to recognize what functionality starts working at wh
 * Both Tx and Rx should blink, meaning that there is two-way traffic between pypilot and the Nano. With a USB connection they both blink or they both don’t. When you connected another way it might be that Rx blinks and Tx does not. If that is the case, give a shout.
 * If you enable the autopilot (‘AP’) you should see the word ‘Engaged’ in the autopilot control, and on the Arduino another red LED should burn.
 * There will be random error messages next to the word SYNC, and this can be expected. These error messages are called ‘flags’ in pypilot parlour, and at this point they are caused by the input pins on the Arduino being left open. Open input pins are bad practice in electronics; if they are left 'floating' they are susceptible to electrostatic influences and worse, damage.
+***
+*) If you don't use the USB serial, but the TTL serial, there's a few things more to do - check out step 14
 ***
 [Step 7: OpenCPN plugin >>>](Step-7-OpenCPN-Pypilot-Plugin)
