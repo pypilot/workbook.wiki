@@ -30,6 +30,7 @@ At the time of writing, the openplotter install as described above still yields 
 git clone https://github.com/pypilot/openplotter-pypilot
 cd openplotter-pypilot/
 sudo python3 setup.py install
+sudo pypilotPostInstall
 openplotter-pypilot
 ```
 
