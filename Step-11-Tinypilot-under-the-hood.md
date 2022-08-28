@@ -67,7 +67,7 @@ git clone https://github.com/pypilot/pypilot
 git clone --depth 1 https://github.com/pypilot/pypilot_data
 cp -rv pypilot_data/* pypilot
 
-scp -r pypilot/ tc@10.10.10.3:~/pypilot_update/
+scp -r pypilot/* tc@10.10.10.3:~/pypilot_update/
 ssh tc@10.10.10.3 "cd pypilot_update; . pypilot.build; sudo reboot"
 ```
 
