@@ -60,6 +60,8 @@ cd pypilot
 ```
 After this, reboot your tinypilot. `sudo reboot` will do, unplugging and replugging the power as well.
 
+> Alas, as per march 2022 this does not work anymore; the `git clone` will time out because unauthenticated access with the git:// protocol is no longer supported. Trying `git clone https://` will not work on tinypilot, because git has been compiled without https-support. In future images this might be the case, so I won't delete the procedure yet for this workbook. Next:
+
 **Upgrading tinypilot remotely** - If connecting tinypilot to the internet is a problem, you can also update it remotely from a raspberry that *is* connected to the internet; replace 10.10.10.3 with the ip address of tinypilot:
 
 ```
