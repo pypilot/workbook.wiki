@@ -32,6 +32,10 @@ The pypilot_hat software module can be **manually configured** by editing ~/.pyp
 
 This pypilot_hat software module also provides a **web interface** at socket :33333 that can be used to configure these same things. Note that the web interface at port :33333 has a startup delay of 30 seconds.
 
+The hat interface is preconfigured for use with the hardware hat (see below). If you want to use keys directly attached to your pypilot raspberry, you must reconfigure the keys with this interface. 
+
+Open the web interface, hit a key (in my test, I shorted GPIO26 to ground). You should see this happen in the interface, and then within a few seconds click one of the actions (in my test, I clicked 'engage'). From then on, shorting GPIO26 to ground engages the autopilot.
+
 ### Hardware
 The pypilot_hat software module can also connect to an **extra arduino** that additionally provides a RF433 wireless remote, NMEA0183 I/O and a buzzer. This extra arduino would need to be programmed with the hat.ino sketch. The reference schematics for this hardware is at https://pypilot.org/schematics/pypilot_tinypilot.pdf. 
 
