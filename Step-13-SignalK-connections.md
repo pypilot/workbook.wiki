@@ -1,3 +1,5 @@
+> WARNING: this information has been written in 2021, when pypilot version was 0.24 and Openplotter was 2.0. In 2023 these versions have by far been superceded and information in this chapter is most likely to be partly obsolete. Work in progress will be documented in the [Workbook Release Notes](workbook-release-notes).
+
 First and for all: SignalK is a big subject. It's a beautiful piece of software that has recently been integrated into openplotter, opencpn and pypilot, and it allows for exchanging nautical data between devices and software components. If you want you can call it a multiplexer, but it is way more than that. It does replace kplex, though. If you want to make a connection with pypilot, you better read up on SignalK first.
 
 There are three ways for getting pypilot sensor data into signalk: **nmea**, **openplotter background script** and **signalk zeroconf**.
