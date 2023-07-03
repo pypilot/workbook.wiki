@@ -7,4 +7,6 @@ Yes, it will be fun to build, but the devil is in the details, and everything wi
 
 For me, I only describe what someone else has created. That person was Sean d'Epagnier and he deserves all the credit for the pypilot. Welcome to the wondrous world of free, open-source autopilots and enjoy the read.
 
+> DISCLAIMER: this workbook was written around 2021. In the meantime many things have changed, both for PyPilot and for OpenPlotter, and for the best! Many of the concepts described are still valid, but practical steps described in this workbook are partly obsolete. In due time I'll update this workbook accordingly, and those chapters that will most likely be affected have -for now- been tagged with a warning.
+
 [What is pypilot >>>](What-is-pypilot)
