@@ -1,3 +1,5 @@
+> WARNING: this information has been written in 2021, when pypilot version was 0.24 and Openplotter was 2.0. In 2023 these versions have by far been superceded and information in this chapter is most likely to be partly obsolete. Work in progress will be documented in the workbook release notes.
+
 First thing we do is to install openplotter, because it is by far the easiest and quickest way to get pypilot up and running. 
 
 To install openplotter, just follow the instructions on [this link](https://openplotter.readthedocs.io/en/latest/getting_started/installing.html): Installing / Basic. You only need an SD card, a Raspberry Pi, and an SD card reader. ‘Headless’ means that you don’t need to hook up any screen, mouse or keyboard to your raspberry: you access the raspberry through VNC, a remote desktop type of thing.
