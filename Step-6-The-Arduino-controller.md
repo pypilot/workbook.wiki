@@ -1,3 +1,5 @@
+> WARNING: this information has been written in 2021, when pypilot version was 0.24 and Openplotter was 2.0. In 2023 these versions have by far been superceded and information in this chapter is most likely to be partly obsolete. Work in progress will be documented in the [Workbook Release Notes](workbook-release-notes).
+
 As said, the pypilot software component is not complete without the motor controller software, and this has to run on an Arduino. As far as I know always an Arduino Nano is used, the small version.
 
 Try not to buy a cheap clone. There are some settings on an Arduino that require ugly tricks to set right. These settings are called fuses, and I compare them with BIOS settings on a PC. If you buy a proper Arduino, the fuses are set all right. If you purchase them from a major retailer, this will increase your chances to get a proper Arduino. If your fuses are wrong, pypilot will give you an clear error message saying your fuses are wrong.
