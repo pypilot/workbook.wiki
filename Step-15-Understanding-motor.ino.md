@@ -1,3 +1,5 @@
+> WARNING: this information has been written in 2021, when pypilot version was 0.24 and Openplotter was 2.0. In 2023 these versions have by far been superceded and information in this chapter is most likely to be partly obsolete. Work in progress will be documented in the [Workbook Release Notes](workbook-release-notes).
+
 Motor.ino can be a daunting piece of software. I don't have classical understanding of it either. This is what I do know.
 
 The mechanism that is at work is 'interrupt-driven pwm', and if you really want to understand the code, you have to google this first. It has to do with on-chip hardware timers that force the processor to interrupt whatever it's doing and jump to the code that has been defined as the 'interrupt handler'. You can spend your whole career doing software without running into interrupts, so don't feel bad if this is new to you.
