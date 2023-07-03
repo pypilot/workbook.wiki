@@ -1,3 +1,5 @@
+> WARNING: this information has been written in 2021, when pypilot version was 0.24 and Openplotter was 2.0. In 2023 these versions have by far been superceded and information in this chapter is most likely to be partly obsolete. Work in progress will be documented in the [Workbook Release Notes](workbook-release-notes).
+
 Let’s have a look at a few parts of the user interface that are relevant for now. Click the ‘Control’ button. The **Autopilot Control screen** comes up. You will have this:
 
 <p align="center"><img width="70%" src="https://user-images.githubusercontent.com/17980560/110976103-c7f8c300-8360-11eb-9905-306d79e21ec2.png"/></p>
