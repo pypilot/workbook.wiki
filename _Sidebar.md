@@ -42,3 +42,4 @@ Pypilot Workbook
 - [Finally](Finally)
 - [Autopilot Route Plugin](Autopilot-Route-Plugin)
 - [Watchdog](Watchdog)
+- [Workbook Release Notes](workbook-release-notes)
