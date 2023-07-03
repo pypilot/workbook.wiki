@@ -1,1 +1,1 @@
-tralala
+* 03-JUL-2023 Created Workbook Release Notes in response to OpenPlotter updates.
