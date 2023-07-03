@@ -1,3 +1,5 @@
+> WARNING: this information has been written in 2021, when pypilot version was 0.24 and Openplotter was 2.0. In 2023 these versions have by far been superceded and information in this chapter is most likely to be partly obsolete. Work in progress will be documented in the [Workbook Release Notes](workbook-release-notes).
+
 We left the Arduino dangling there on the desk, with all input pins at the mercy of electrostatic discharges. So the next thing that needs to be done now is to wire up the Arduino, basically: build the electronics. Everything you need to know is in the comments in the source code of motor.ino. 
 
 The **reference schematic** can be found on the pypilot store, on the page for Pypilot Motor Controller, scroll down and click [schematics](https://pypilot.org/schematics/hbridge_controller.pdf). The first page is an H-bridge motor driver implementation, the second page shows how to wire all inputs. 
