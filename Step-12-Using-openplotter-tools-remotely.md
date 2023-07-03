@@ -1,3 +1,5 @@
+> WARNING: this information has been written in 2021, when pypilot version was 0.24 and Openplotter was 2.0. In 2023 these versions have by far been superceded and information in this chapter is most likely to be partly obsolete. Work in progress will be documented in the [Workbook Release Notes](workbook-release-notes).
+
 As said before, the tools on openplotter default to connect to the pypilot on _localhost_. They can, however, be used on a _remote_ pypilot. This is useful when you want to connect to an attached tinypilot.
 
 This applies to the following scripts:
