@@ -50,6 +50,8 @@ Pypilot Workbook
   * [Step 9: Debian under the hood](debian-under-the-hood)
   * [Step 10: Tinypilot under the hood](tinypilot-under-the-hood)
   * [Step 11: Openplotter details](openplotter-details)
+- [Updating pypilot: debian](updating-pypilot-debian)
+- [Updating pypilot: tinypilot](updating-pypilot-tinypilot) 
 - [Feedback](Feedback)
 - [Todo](Todo)
 - [Finally](Finally)
