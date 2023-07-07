@@ -2,7 +2,7 @@
 
 As said, the pypilot software component is not complete without the motor controller software, and this has to run on an Arduino. As far as I know always an Arduino Nano is used, the small version.
 
-Try not to buy a cheap clone. There are some settings on an Arduino that require ugly tricks to set right. These settings are called fuses, and I compare them with BIOS settings on a PC. If you buy a proper Arduino, the fuses are set all right. If you purchase them from a major retailer, this will increase your chances to get a proper Arduino. If your fuses are wrong, pypilot will give you an clear error message saying your fuses are wrong.
+> Try not to buy a cheap clone. There are some settings on an Arduino that require ugly tricks to set right. These settings are called fuses, and I compare them with BIOS settings on a PC. If you buy a proper Arduino, the fuses are set all right. If you purchase them from a major retailer, this will increase your chances to get a proper Arduino. If your fuses are wrong, pypilot will give you an clear error message saying your fuses are wrong.
 
 Next is to get the sketch. You need two files and you best get them from github: https://github.com/pypilot/pypilot/tree/master/arduino/motor. The files are motor.ino and crc.h. 
 
