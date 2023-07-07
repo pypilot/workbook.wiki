@@ -50,6 +50,8 @@ sudo systemctl start pypilot_web
 sudo systemctl start pypilot_hat
 ```
 
+
+
 # Tinypilot install
 Tinypilot installs from an image onto a pizero. So you download the image, copy it to an SD card, and stick the SD card into a pizero. The image is compressed, and the commands to decompress it are best executed from a linux machine, for instance another raspberry.
 
@@ -64,10 +66,12 @@ xzcat tinypilot_2021_11_16.img.xz | sudo dd of=/dev/sda bs=4M
 
 By default, tinypilot starts an access point named 'pypilot'. You are supposed to either leave it at that, or to attach a device to this access point and use the web interface at http://192.168.14.1/wifi to change the IP configuration.
 
-Tinypilot runs its services automatically at startup. If you want to ssh into it, user username tc and password pypilot. 
+Tinypilot runs its services automatically at startup. If you want to ssh into it, user username tc and password pypilot.
+
+Tinypilot running on a pizero is by far the most energy-efficient and stable solution, and preferable for operational purposes.
 
 # Openplotter install
-
+If you have openplotter, you can install PyPilot as an app. This takes care of all dependencies and leaves you with a fully integrated pypilot environment, complete with custom made interface screens. Instructions for this are available at https://openplotter.readthedocs.io/en/3.x.x/pypilot/pypilot_app.html
 
 ***
 
