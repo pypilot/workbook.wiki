@@ -39,7 +39,7 @@ Pypilot Workbook
   * [Parameters](parameters)
   * [Gains](gains)
   * NEW
-  * [Step 1: Installing pypilot](Step-1-Install-pypilot)
+  * [Step 1: Installing pypilot](Install-pypilot)
   * [Step 2: Web interface](web-interface)
   * [Step 3: OpenCPN pypilot plugin](opencpn-pypilot-plugin)
   * [Step 4: Installing the arduino](installing-the-arduino)
