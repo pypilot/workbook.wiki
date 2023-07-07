@@ -9,7 +9,7 @@ In this step, you will install pypilot. I'll describe three options:
 # Raspberry install
 This installation is for if you are technically interested in what pypilot is and how it works. You need a clean raspberry with a fresh raspbian operating system on it. In my case, I used a raspberry 3 model b+, and I installed Raspberry Pi OS, the bullseye version. Just follow the Getting Started section on the raspberry site.
 
-Once running, use the Raspberry Pi Configuration tool (under Raspberry -> Preferences; in an ssh session type `sudo raspi-config`) to _enable_ I2C, SPI and Serial Portinterfaces and _disable_ Serial Console. For myself, I also enable SSH and VNC at this point. Don't forget to reboot.
+Once running, use the Raspberry Pi Configuration tool (under Raspberry -> Preferences; in an ssh session type `sudo raspi-config`) to _enable_ I2C, SPI and Serial Port interfaces and _disable_ Serial Console. For myself, I also enable SSH and VNC at this point. Don't forget to reboot.
 
 Then, read the readme on https://github.com/pypilot/pypilot. Once you click this link, you are on sacred grounds: this is the place in the whole world where you will find the authoritative source code of pypilot. So you'd better read this readme religiously.
 
