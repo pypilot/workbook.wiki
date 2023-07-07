@@ -44,7 +44,7 @@ Pypilot Workbook
   * [Step 3: OpenCPN pypilot plugin](opencpn-pypilot-plugin)
   * [Step 4: Installing the arduino](installing-the-arduino)
   * [Step 5: Wiring the arduino](wiring-the-arduino)
-  * [Step 6: Data connections](data-connections)
+  * [Step 6: Setting up data connections](setting-up-data-connections)
   * [Step 7: SignalK connections](signalk-connections)
   * [Step 8: HAT interface](hat-interface)
   * [Step 9: Debian under the hood](debian-under-the-hood)
