@@ -1,4 +1,4 @@
-> THIS 'NEW' SECTION IS WORK IN PROGRESS
+> WORK IN PROGRESS JUL-2023
 
 In this step, you will install pypilot. I'll describe three options:
 
