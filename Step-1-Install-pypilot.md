@@ -1,3 +1,5 @@
+> THIS 'NEW' SECTION IS WORK IN PROGRESS
+
 In this step, you will install pypilot. I'll describe three options:
 
  * [Raspberry install](#raspberry-install)
