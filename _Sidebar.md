@@ -22,16 +22,16 @@ Pypilot Workbook
 - [The steps](The-Steps)
   * NEW
   * [Step 1: Installing pypilot](Step-1-Install-pypilot)
-  * [Step 2: Web interface]()
-  * [Step 3: OpenCPN pypilot plugin]()
-  * [Step 4: Installing the arduino]()
-  * [Step 5: Wiring the arduino]()
-  * [Step 6: Data connections]()
-  * [Step 7: SignalK connections]()
-  * [Step 8: HAT interface]()
-  * [Step 9: Debian under the hood]()
-  * [Step 10: Tinypilot under the hood]()
-  * [Step 11: Openplotter details]()
+  * [Step 2: Web interface](x)
+  * [Step 3: OpenCPN pypilot plugin](x)
+  * [Step 4: Installing the arduino](x)
+  * [Step 5: Wiring the arduino](x)
+  * [Step 6: Data connections](x)
+  * [Step 7: SignalK connections](x)
+  * [Step 8: HAT interface](x)
+  * [Step 9: Debian under the hood](x)
+  * [Step 10: Tinypilot under the hood](x)
+  * [Step 11: Openplotter details](x)
 
 
   * OLD
