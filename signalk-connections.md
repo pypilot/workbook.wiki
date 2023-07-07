@@ -1,9 +1,14 @@
 > WORK IN PROGRESS JUL-2023
 
-## Signalk zeroconf
-The **modern** way of interfacing pypilot to signalk, is to have pypilot connect to signalk instead . This was introduced in March 2020 (v0.21) and it does require a recent version of pypilot; the tests here were done with v0.24. From a technical point of view, this method is exquisite: there is no senseless up-and-down sending of nmea messages to the whole world - no - there is one operational data store of nautical data, and as a client, you subscribe to updates of only the data you need. 
+## Starting points
+* Currently signalk connection does not enable additional modes. These modes only seem to be enabled by providing pypilot with RMC, APB and WMV messages through the 20220 port. This can be done though the signalk-to-nmea0183 plugin and a tcp data connection to pypilot's port 20220.
+* There is no way to provide route tracking information from opencpn to pypilot other than 20220.
+* The pypilot-signalk connection is handy for interfacing data from pypilot into signalk
 
-This signalk connection works with a zero configuration mechanism: pypilot will find the signalk server all by itself by issuing a 'service discovery request' onto the network. Some agent (more on that later) answers pypilot with the address of signalk, and then pypilot connects to signalk on that address. Pypilot will then issue an Access Request into signalk, and when you approve that request manually in signalk, a permanent connection is established. 
+## Setup
+The **modern** way of interfacing pypilot to signalk, is to have pypilot initiate a connection to signalk. This was introduced in March 2020 (v0.21) and it does require a recent version of pypilot; the tests here were done with v0.36. From a technical point of view, this method is exquisite: there is no senseless up-and-down sending of nmea messages to the whole world - no - there is one operational data store of nautical data, and as a client, you subscribe to updates of only the data you need. 
+
+This signalk connection works with a **zero configuration** mechanism: pypilot will find the signalk server all by itself by issuing a 'service discovery request' onto the network. Some agent (more on that later) answers pypilot with the address of signalk, and then pypilot connects to signalk on that address. Pypilot will then issue an Access Request into signalk, and when you approve that request manually in signalk, a permanent connection is established. 
 
 This requires some things to be set up, which are not there by default.
 
@@ -46,13 +51,14 @@ From that point on, you will also find navigation.attitude in your signalk data 
 
 ***
 
-This pypilot initiated signalk connection should be able to replace all nautical data interchange with pypilot: you should not need to send NMEA wind, track, gps data to pypilot anymore. When this connection works, port 20220 is obsolete.
-
 So in short, to get signalk zeroconf working:
 * install packages
 * switch on mdns
 * approve access request, read-write
 
+
+***
+This pypilot initiated signalk connection should be able to replace all nautical data interchange with pypilot: you should not need to send NMEA wind, track, gps data to pypilot anymore. When this connection works, port 20220 is obsolete. However, this does not work. So to this end, the signalk interface is not really useful.
 ***
 With regard to heel and pitch, these readings are affected by the compass heading offset that is set in the compass calibration screen. See https://forum.openmarine.net/showthread.php?tid=2946&pid=17922#pid17922. This effect makes the usability of pitch and heel somewhat non-universal.
 
