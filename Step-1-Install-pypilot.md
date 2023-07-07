@@ -1,8 +1,8 @@
 In this step, you will install pypilot. I'll describe three options:
 
- * Raspberry install
- * Tinypilot install
- * Openplotter install
+ * [Raspberry install](#raspberry-install)
+ * [Tinypilot install](#tinypilot-install)
+ * [Openplotter install](#openplotter-install)
 
 # Raspberry install
 This installation is for if you are technically interested in what pypilot is and how it works. You need a clean raspberry with a fresh raspbian operating system on it. In my case, I used a raspberry 3 model b+, and I installed Raspberry Pi OS, the bullseye version. Just follow the Getting Started section on the raspberry site.
