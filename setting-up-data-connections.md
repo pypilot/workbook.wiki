@@ -1,0 +1,1 @@
+Port 20220, basically. Extra connection from opencpn. Forward NMEA.
