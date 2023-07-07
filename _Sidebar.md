@@ -20,6 +20,9 @@ Pypilot Workbook
   * [NMEA0183 messages](Data-connections#NMEA0183-messages)
   * [SignalK messages](Data-connections#SignalK-messages)
 - [The steps](The-Steps)
+  * NEW
+  * [Step 1: Install pypilot](Step-1-Install-pypilot)
+  * OLD
   * [Step 1: Install Openplotter Headless](Step-1-Install-Openplotter-Headless)
   * [Step 2: Install pypilot](Step-2-Install-pypilot)
   * [Step 3: The openplotter user interface](Step-3-The-openplotter-user-interface)
