@@ -32,8 +32,6 @@ Pypilot Workbook
   * [Step 9: Debian under the hood](x)
   * [Step 10: Tinypilot under the hood](x)
   * [Step 11: Openplotter details](x)
-
-
   * OLD
   * [Step 1: Install Openplotter Headless](Step-1-Install-Openplotter-Headless)
   * [Step 2: Install pypilot](Step-2-Install-pypilot)
