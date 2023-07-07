@@ -51,6 +51,20 @@ sudo systemctl start pypilot_hat
 ```
 
 # Tinypilot install
+Tinypilot installs from an image onto a pizero. So you download the image, copy it to an SD card, and stick the SD card into a pizero. The image is compressed, and the commands to decompress it are best executed from a linux machine, for instance another raspberry.
+
+You can find the image and instructions on https://pypilot.org, Download.
+
+For the current image, these are the commands to execute to download and copy it:
+
+```
+wget https://pypilot.org/download.php?Down=images/tinypilot_2021_11_16.img.xz -O tinypilot_2021_11_16.img.xz
+xzcat tinypilot_2021_11_16.img.xz | sudo dd of=/dev/sda bs=4M
+```
+
+By default, tinypilot starts an access point named 'pypilot'. You are supposed to either leave it at that, or to attach a device to this access point and use the web interface at http://192.168.14.1/wifi to change the IP configuration.
+
+Tinypilot runs its services automatically at startup. If you want to ssh into it, user username tc and password pypilot. 
 
 # Openplotter install
 
