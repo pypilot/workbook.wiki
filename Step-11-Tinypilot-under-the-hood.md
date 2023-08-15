@@ -73,8 +73,9 @@ cp -rv pypilot_data/* pypilot
 
 ssh tc@10.10.10.3 "mkdir pypilot_update"
 scp -r pypilot/* tc@10.10.10.3:~/pypilot_update/
-ssh tc@10.10.10.3 "cd pypilot_update; . pypilot.build; sudo reboot"
+ssh tc@10.10.10.3 "cd pypilot_update; . pypilot.build; . pypilot.build; sudo reboot"
 ```
+> Note: you see correctly that the pypilot.build script is run twice (as in: two times!). If you don't do this, pypilot will not run, lamenting about linebuffer. 
 
 **Roll back upgrade** - In both cases, you can revert to the old version of pypilot by running pypilot.build in the old source directory:
 ```
