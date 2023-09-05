@@ -54,11 +54,11 @@ In the snipplet above you see how you **receive** from pypilot the pitch, roll a
 
 You can also **send** NMEA0183 messages to this socket 20220. The following messages are recognized:
 * APB (bearing to waypoint and crosstrack error)
-* WMV (apparent wind angle and apparent wind speed)
+* MWV (apparent wind angle and apparent wind speed)
 * RMC (speed over ground, lat/lon, and gps timestamp)
 * RSA (rudder angle)
 
-It has already been mentioned a few times: for the autopilot mode GPS/Track pypilot needs APB messages, for Apparent Wind pypilot needs WMV messages, and for True Wind pypilot needs WMV and RMC messages.
+It has already been mentioned a few times: for the autopilot mode GPS/Track pypilot needs APB messages, for Apparent Wind pypilot needs MWV messages, and for True Wind pypilot needs MWV and RMC messages.
 
 To interface these nmea messages to and from pypilot, you can configure your multiplexer to do so. There are various options: you can use a hardware multiplexer, OpenCPN Data Connections, kplex, signalk.
 
