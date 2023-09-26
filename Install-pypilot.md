@@ -55,9 +55,12 @@ sudo systemctl start pypilot_hat
 
 
 # Tinypilot install
-Tinypilot running on a pizero is by far the most energy-efficient and stable solution, and preferable for operational purposes.
+Tinypilot running on a pizero is by far the most energy-efficient and stable solution, and preferable for operational purposes. There are two images available:
 
-Tinypilot installs from an image onto a pizero. So you download the image, copy it to an SD card, and stick the SD card into a pizero. The image that you download is compressed, and the commands to decompress it are best executed from a another linux machine, for instance another raspberry.
+* The official Tinypilot image that installs on a **Pi Zero**
+* An alternative image that installs on a **Pi4/Pi zero 2**, a.k.a. "stelian's image"
+
+**The official Tinypilot** installs from an image onto a **pizero** and is based on Tinycore 9. So you download the image, copy it to an SD card, and stick the SD card into a pizero. The image that you download is compressed, and the commands to decompress it are best executed from a another linux machine, for instance another raspberry.
 
 You can find the image and instructions on https://pypilot.org, Download.
 
@@ -71,6 +74,8 @@ xzcat tinypilot_2021_11_16.img.xz | sudo dd of=/dev/sda bs=4M
 By default, tinypilot starts an access point named 'pypilot'. You are supposed to either leave it at that, or to attach a device to this access point and use the web interface at http://192.168.14.1/wifi to change the IP configuration.
 
 Tinypilot runs its services automatically at startup. If you want to ssh into it, user username tc and password pypilot.
+
+**The alternative tinypilot image** is based on Tinycore 13 and can be installed on newer hardware, like Raspberry Pi 4 and PiZero 2. The image was created during the height of Covid, when the PiZero was globally out of stock, as a spin-off for a commercial pypilot product. Although the alternative image is available on the pypilot.org download site, it has not been embraced by the development team and might therefor fail basic tests.
 
 # Openplotter install
 If you have openplotter, you can install PyPilot as an app. This takes care of all dependencies and leaves you with a fully integrated pypilot environment, complete with custom made interface screens. Instructions for this are available at https://openplotter.readthedocs.io/en/3.x.x/pypilot/pypilot_app.html
