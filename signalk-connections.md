@@ -57,7 +57,7 @@ So in short, to get signalk zeroconf working:
 * approve access request, read-write
 
 ***
-In the tinycore13 image, there are libraries missing to connect to signalk. They can be loaded with the following command; for persistency this command needs to be included in the bootlocal.sh:
+In the tinycore13 image, there are [libraries missing](https://forum.openmarine.net/showthread.php?tid=3754&pid=23717#pid23717) to connect to signalk. They can be loaded with the following command; for persistency this command needs to be included in the bootlocal.sh:
 ```
 tce-load -i python3.8-urllib3 python3.8-chardet python3.8-certifi python3.8-idna
 ```
