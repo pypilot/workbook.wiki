@@ -56,7 +56,11 @@ So in short, to get signalk zeroconf working:
 * switch on mdns
 * approve access request, read-write
 
-
+***
+In the tinycore13 image, there are libraries missing to connect to signalk. They can be loaded with the following command; for persistency this command needs to be included in the bootlocal.sh:
+```
+tce-load -i python3.8-urllib3 python3.8-chardet python3.8-certifi python3.8-idna
+```
 ***
 This pypilot initiated signalk connection should be able to replace all nautical data interchange with pypilot: you should not need to send NMEA wind, track, gps data to pypilot anymore. When this connection works, port 20220 is obsolete. However, this does not work. So to this end, the signalk interface is not really useful.
 ***
