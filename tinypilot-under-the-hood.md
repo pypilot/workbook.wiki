@@ -6,7 +6,7 @@ Tinypilot runs under TinyCore Linux. This linux deviates from regular linux dist
 
 Take a moment to let sink in what a main difference is between debian derivates and tinycore linux:
 - In debian, packages are .deb files and they are installed once from the .deb file onto the read-write root file system. 
-- In tinycore linux, packages are .tcz files, and they are loaded at boot-time onto a memory-based read-only filesystem, and symbolic links are created to the executables. The script that loads the packages at boot-time, is the script `/opt/bootlocal.sh`. The command that loads .tcz packages is `tce-load`.
+- In tinycore linux, packages are .tcz files, and they are loaded at boot-time onto a memory-based read-only filesystem, and symbolic links are created to the executables. The script that loads the packages at boot-time, is the script `/opt/bootlocal.sh`. The command that loads .tcz packages is `tce-load`. Missing .tcz packages can be found on http://repo.tinycorelinux.net/9.x/.
 
 >Note that /opt/bootlocal.sh runs in the background, but still outputs its data to the console. So when you look at the boot sequence on the console (if you attach a display to your pi), the shell prompt will be overwritten by the bootlocal.sh output. Pypilot will already be running, while bootlocal.sh continues loading some secondary 'development tools', which might show some error messages. This might cause you to think falsely that something went wrong in the pypilot startup, but if you check the browser interface, you are likely to find that pypilot is already up and running.
 
