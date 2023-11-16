@@ -62,7 +62,7 @@ Tinypilot running on a pizero is by far the most energy-efficient and stable sol
 
 **The official Tinypilot** installs from an image onto a **pizero** and is based on Tinycore 9. So you download the image, copy it to an SD card, and stick the SD card into a pizero. The image that you download is compressed, and the commands to decompress it are best executed from a another linux machine, for instance another raspberry.
 
-You can find the image and instructions on https://pypilot.org, Download.
+You can find the image and instructions on https://pypilot.org, Download *).
 
 For the current image, these are the commands to execute to download and copy it:
 
@@ -81,5 +81,6 @@ Tinypilot runs its services automatically at startup. If you want to ssh into it
 If you have openplotter, you can install PyPilot as an app. This takes care of all dependencies and leaves you with a fully integrated pypilot environment, complete with custom made interface screens. Instructions for this are available at https://openplotter.readthedocs.io/en/3.x.x/pypilot/pypilot_app.html
 
 ***
-
+*) There's a beta image available as well https://forum.openmarine.net/showthread.php?tid=4952&pid=27577#pid27577
+***
 [Step 3: The openplotter user interface >>>](Step-3-The-openplotter-user-interface)
