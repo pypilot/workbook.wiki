@@ -81,6 +81,7 @@ Tinypilot runs its services automatically at startup. If you want to ssh into it
 If you have openplotter, you can install PyPilot as an app. This takes care of all dependencies and leaves you with a fully integrated pypilot environment, complete with custom made interface screens. Instructions for this are available at https://openplotter.readthedocs.io/en/3.x.x/pypilot/pypilot_app.html
 
 ***
-*) There's a beta image available as well https://forum.openmarine.net/showthread.php?tid=4952&pid=27577#pid27577
+*) There's a beta image available as well https://forum.openmarine.net/showthread.php?tid=4952&pid=27577#pid27577; this is also a Tinycore 9 image, but it has PyPilot 0.42 on it.
+
 ***
 [Step 3: The openplotter user interface >>>](Step-3-The-openplotter-user-interface)
