@@ -19,8 +19,8 @@ The 4 wire cable with a watertight connector should be connected to the raspberr
  Pypilot motor controller |  Raspberry pi
 -- | -- 
 Vcc  | 3V3 pin 1  
-RxD  | TxD pin 10
-TxD  | RxD pin 8
+RxD  | TxD pin 8
+TxD  | RxD pin 10
 Gnd  | Gnd pin 6
 
 Please note that RxD and TxD are crossed. This is a point-to-point connection, and for that you connect TxD to RxD and vice versa. I won't mention wire colours here, you must figure that out yourself. If you bought an IMU from the pypilot store it comes with a cable that matches the one from the pypilot motor controller.
