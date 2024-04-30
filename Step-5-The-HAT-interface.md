@@ -49,7 +49,7 @@ A few notes to interpret this diagram:
 The main reason for this extra HAT arduino is to offload the raspberry. Besides, the signal that comes out the RF433 module is serial, but too long in term of bits and too non-standard to be handled by a standard UART. It needs to be sampled (as in bitbanging) and there is no way the raspberry could do that as well, next to being autopilot and all.
 
 ### Pypilot Hat
-This hardware module as described in the reference schematics can be bought ready-made [at the pypilot web shop](https://pypilot.org/store/index.php?rt=product/product&path=71&product_id=132).
+This hardware module as described in the reference schematics can be bought ready-made [at the pypilot web shop](https://pypilot.org/opencart/index.php?route=product/product&path=62&product_id=56).
 
 
 
